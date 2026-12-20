@@ -86,7 +86,7 @@ Python 3.11 and Node 20+.
 ```bash
 cd backend
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
-pip install torch --index-url https://download.pytorch.org/whl/cpu
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt
 python scripts/fetch_models.py        # or train your own, below
 cd ../frontend && npm ci && npm run build && cd ../backend

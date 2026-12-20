@@ -12,7 +12,7 @@ ENV PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1 PYTHONIOENCODING=utf-8 \
     KAVACH_DB=/data/kavach.db KAVACH_STATIC=/app/frontend/dist
 RUN apt-get update && apt-get install -y --no-install-recommends libgl1 libglib2.0-0 && rm -rf /var/lib/apt/lists/*
 WORKDIR /app/backend
-RUN pip install torch==2.16.* --index-url https://download.pytorch.org/whl/cpu
+RUN pip install torch==2.16.* torchvision --index-url https://download.pytorch.org/whl/cpu
 COPY backend/requirements.txt .
 RUN pip install -r requirements.txt
 COPY backend/ ./
