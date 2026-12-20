@@ -1,0 +1,20 @@
+# docker compose up                      -> Kavach on http://localhost:8000 (template explanations)
+# docker compose --profile llm up        -> also runs Ollama; then pull the model once:
+#   docker compose exec ollama ollama pull qwen2.5:3b
+services:
+  kavach:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      LLM_BASE_URL: ${LLM_BASE_URL:-http://ollama:11434/v1}
+      LLM_MODEL: ${LLM_MODEL:-qwen2.5:3b}
+    volumes: ["kavach-data:/data"]
+    restart: unless-stopped
+  ollama:
+    image: ollama/ollama
+    profiles: ["llm"]
+    volumes: ["ollama:/root/.ollama"]
+    restart: unless-stopped
+volumes:
+  kavach-data:
+  ollama:

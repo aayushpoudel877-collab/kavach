@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+# Node
+node_modules/
+frontend/dist/
+*.log
+# Models are large: shipped as a GitHub release asset (scripts/fetch_models.py)
+backend/models/*
+!backend/models/.gitkeep
+# Local data
+*.db
+*.db-wal
+*.db-shm
+backend/data/community.csv
+.env*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,12 @@
+**/node_modules
+**/.venv
+**/__pycache__
+**/.pytest_cache
+frontend/dist
+.git
+*.db
+*.db-*
+*.log
+.env*
+backend/models/.cache
+backend/models/e5-small/.cache

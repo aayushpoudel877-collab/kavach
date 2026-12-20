@@ -1,0 +1,267 @@
+[
+  {
+    "id": "wallet-kyc",
+    "type": "wallet_kyc",
+    "title": "Fake KYC update for eSewa, Khalti or bank accounts",
+    "how_it_works": "The scammer says your wallet or bank account will be blocked unless you update KYC right now. The link opens a copy of the real login page, or the 'officer' asks for your MPIN and OTP. With those they empty the account within minutes.",
+    "warning_signs": [
+      "Threat that the account will be blocked or suspended today",
+      "A link that is not the official app or website",
+      "Request for MPIN, PIN, password or OTP",
+      "Message from a personal mobile number instead of the official short code"
+    ],
+    "what_to_do": [
+      "Do not click the link. Open the official app yourself and check if any KYC notice is there.",
+      "Never share MPIN, PIN or OTP with anyone. Real staff never ask for them.",
+      "If you already shared details, call your wallet or bank on the number printed on its official app or website and ask them to block the account now.",
+      "Report the number and message to the Nepal Police Cyber Bureau."
+    ],
+    "example": "Tapai ko eSewa account block hudai cha, KYC update garna link ma click garnus",
+    "source": "Nepal Rastra Bank customer-safety guidance; wallet providers' published warnings"
+  },
+  {
+    "id": "otp-sharing",
+    "type": "otp_bank",
+    "title": "Someone asks for the OTP or code sent to your phone",
+    "how_it_works": "An OTP is the last lock on your account. Scammers pretend to be bank staff, or say they sent the code to you 'by mistake', or claim they sent you money and need the code. Whoever has the OTP can log in or approve a payment as you.",
+    "warning_signs": [
+      "Anyone asking you to read out or forward an OTP or verification code",
+      "Story that money or a code was sent to you by mistake",
+      "Caller says your card is blocked and the code will unblock it",
+      "Request for card number, expiry date or PIN"
+    ],
+    "what_to_do": [
+      "Never tell anyone an OTP, even someone who says they are from the bank or a relative.",
+      "If money really came by mistake, the bank reverses it. You do not need to send anything.",
+      "Hang up and call the bank's official number yourself.",
+      "If you shared a code, call the bank immediately to freeze the account, then report to police."
+    ],
+    "example": "Galti le tapai ko number ma OTP gayo, tyo code pathaidinus na",
+    "source": "Nepal Rastra Bank and commercial banks' public notices"
+  },
+  {
+    "id": "lottery",
+    "type": "lottery_prize",
+    "title": "Fake lottery, lucky draw or prize from NTC, Ncell or a wallet",
+    "how_it_works": "You are told you won cash, a phone or a vehicle in a draw you never entered. To claim it you must pay a 'tax', 'registration' or 'delivery' fee. The prize never comes, and they keep asking for more fees.",
+    "warning_signs": [
+      "You won something you never entered",
+      "A fee must be paid before you receive the prize",
+      "Payment to a personal wallet or mobile number",
+      "Deadline pressure: offer ends today"
+    ],
+    "what_to_do": [
+      "Do not pay any fee. Real prizes do not ask the winner to pay first.",
+      "Check the telecom's or wallet's official website or call its official helpline.",
+      "Block the number and report it to Nepal Police Cyber Bureau."
+    ],
+    "example": "Badhai cha! Tapai ko number NTC lucky draw ma Rs 10 lakh jitnu bhayo",
+    "source": "Nepal Telecom and Ncell public advisories; Nepal Police Cyber Bureau"
+  },
+  {
+    "id": "job-abroad",
+    "type": "job_abroad",
+    "title": "Fake foreign employment or work-from-home job offer",
+    "how_it_works": "The offer promises high salary abroad, a ready visa and few seats left, but asks for an advance payment, passport copy or 'form fee' to a personal account. Work-from-home versions ask for a joining fee for liking posts or typing data.",
+    "warning_signs": [
+      "Salary that is much higher than normal for the work",
+      "Advance payment to a personal number or wallet",
+      "No interview, guaranteed visa, very short timeline",
+      "Agency name you cannot find in the government list of licensed agencies"
+    ],
+    "what_to_do": [
+      "Check that the recruiting agency is licensed with the Department of Foreign Employment before paying anything.",
+      "Pay only through the agency's official bank account and keep receipts.",
+      "Never pay a 'joining fee' for an online job.",
+      "Report fraud to the Department of Foreign Employment or the police."
+    ],
+    "example": "Malaysia ma kaam, talab Rs 1 lakh, aaja nai advance pathaunus",
+    "source": "Department of Foreign Employment, Nepal"
+  },
+  {
+    "id": "loan-app",
+    "type": "loan_app",
+    "title": "Instant loan apps and loan harassment",
+    "how_it_works": "Apps promise quick loans with no documents but ask for access to your contacts and photos. Some charge a fee before 'releasing' the loan and never pay. Others lend at extreme interest and then threaten to message your family and friends.",
+    "warning_signs": [
+      "Loan with no documents and approval in minutes",
+      "App wants access to contacts, gallery or SMS",
+      "Fee required before the loan is released",
+      "Threats to shame you to your contacts"
+    ],
+    "what_to_do": [
+      "Borrow only from banks and financial institutions licensed by Nepal Rastra Bank.",
+      "Do not give an app access to your contacts or photos.",
+      "If you are threatened, keep screenshots and report to the Nepal Police Cyber Bureau. Do not pay under threat.",
+      "Uninstall the app and change passwords you used in it."
+    ],
+    "example": "Bina dhito loan Rs 50,000, app install garnus",
+    "source": "Nepal Rastra Bank notices on unlicensed lending; Nepal Police Cyber Bureau"
+  },
+  {
+    "id": "investment",
+    "type": "romance_investment",
+    "title": "Guaranteed-profit investment and crypto groups",
+    "how_it_works": "A friendly stranger or a group promises daily or weekly profit, shows screenshots of others earning, and lets you withdraw a small amount once. When you put in more, withdrawals stop and new 'fees' appear.",
+    "warning_signs": [
+      "Guaranteed daily or weekly profit",
+      "Pressure to invite others or deposit more",
+      "Money sent to personal wallets or crypto addresses",
+      "Contact started by a stranger, often by 'wrong number'"
+    ],
+    "what_to_do": [
+      "No real investment guarantees daily profit. Do not deposit.",
+      "Cryptocurrency trading and payments are not legal in Nepal, so there is no protection if money is lost.",
+      "Stop replying, keep screenshots and report to Nepal Police Cyber Bureau."
+    ],
+    "example": "Daily 10% profit guaranteed! Invest Rs 50,000 with our expert",
+    "source": "Nepal Rastra Bank notices on cryptocurrency; Securities Board of Nepal"
+  },
+  {
+    "id": "romance-gift",
+    "type": "romance_investment",
+    "title": "Online friend sends a 'gift' stuck at customs",
+    "how_it_works": "Someone you met online, often claiming to be a foreign soldier, doctor or engineer, builds trust and says they sent you an expensive gift. Then a 'customs officer' asks you to pay clearance charges. There is no parcel.",
+    "warning_signs": [
+      "Person you never met in real life sends a costly gift",
+      "Customs or courier fee paid to a personal account",
+      "Emotional pressure, love talk early on",
+      "Story keeps changing, more fees keep coming"
+    ],
+    "what_to_do": [
+      "Customs in Nepal does not collect fees through personal phone numbers or wallets.",
+      "Do not pay. Talk to a family member before sending any money to someone you met online.",
+      "Report the profile to the platform and to Nepal Police Cyber Bureau."
+    ],
+    "example": "Dubai bata gift pathako cha, airport ma customs tirnu paryo",
+    "source": "Nepal Police Cyber Bureau public awareness posts"
+  },
+  {
+    "id": "links",
+    "type": "general",
+    "title": "How to check a link before you click",
+    "how_it_works": "Scam links copy a real brand's name with extra words, such as esewa-kyc-update or nabil-secure-login, or hide the address behind a short link. The page looks real and collects your login details.",
+    "warning_signs": [
+      "Brand name plus extra words in the address",
+      "Short links like bit.ly or tinyurl in a bank or wallet message",
+      "Unusual endings like .xyz, .online, .info",
+      "Spelling mistakes in the address"
+    ],
+    "what_to_do": [
+      "Do not open links in messages about your money. Type the official address yourself or use the official app.",
+      "If you entered details on a link, change your password and PIN now and call the provider."
+    ],
+    "example": "Verify here esewa-kyc-update.com",
+    "source": "General cybersecurity practice; Nepal Telecommunications Authority awareness material"
+  },
+  {
+    "id": "report",
+    "type": "general",
+    "title": "What to do if you already lost money",
+    "how_it_works": "Speed matters. Banks and wallets can sometimes hold money that has not yet been withdrawn if you report within the first hours.",
+    "warning_signs": [
+      "Money left your account without your approval",
+      "You shared OTP, PIN or card details"
+    ],
+    "what_to_do": [
+      "Call your bank or wallet on its official number and ask them to block the account and the transaction.",
+      "Write down the scammer's number, wallet ID, link and time of payment. Take screenshots.",
+      "File a complaint with the Nepal Police Cyber Bureau or your nearest police office. In an emergency call 100.",
+      "Tell family members so they are not targeted next."
+    ],
+    "example": "Maile OTP diye, account bata paisa gayo",
+    "source": "Nepal Police Cyber Bureau"
+  },
+  {
+    "id": "safe-signs",
+    "type": "safe",
+    "title": "Signs a message is likely genuine",
+    "how_it_works": "Real OTP and transaction messages come from the provider's short code, tell you not to share the code, and never ask you to reply with it or click a link to keep your account.",
+    "warning_signs": [
+      "Message only informs you; it asks for nothing",
+      "It warns you not to share the code",
+      "It matches a payment or login you just made"
+    ],
+    "what_to_do": [
+      "If the message matches something you just did, it is likely fine.",
+      "If it shows a payment you did not make, call the provider on its official number."
+    ],
+    "example": "Your eSewa OTP is 482913. Do not share this code with anyone.",
+    "source": "Wallet and bank message formats"
+  },
+  {
+    "id": "family-new-number",
+    "type": "impersonation",
+    "title": "A 'relative' or friend with a new number asks for money",
+    "how_it_works": "The scammer writes as your son, nephew, friend or boss, says their phone was lost or they are in hospital or trouble, and asks for money to a wallet right away. They often copy names and photos from Facebook.",
+    "warning_signs": [
+      "New or unknown number claiming to be someone you know",
+      "An emergency that needs money in minutes",
+      "Payment to a wallet or account in another person's name",
+      "Asks you not to tell others or says they cannot talk on a call"
+    ],
+    "what_to_do": [
+      "Call the person on their old number, or ask a family member, before you send anything.",
+      "Ask a question only the real person would know.",
+      "Never send money only because of a message, even if the name and photo look right."
+    ],
+    "example": "Mama, ma naya number bata, hospital ma chu, Rs 20,000 eSewa ma pathaidinu",
+    "source": "Nepal Police Cyber Bureau public awareness posts"
+  },
+  {
+    "id": "fake-authority",
+    "type": "impersonation",
+    "title": "Fake police, court, tax or telecom officer",
+    "how_it_works": "A caller or message says your SIM, account or parcel is linked to a crime, there is a case or arrest warrant, or your video will be leaked, and you can settle it by paying now. Real offices do not settle cases by mobile wallet.",
+    "warning_signs": [
+      "Threat of arrest, case, SIM closure or leaked video",
+      "Demand to pay a fine or 'settlement' to a personal number or wallet",
+      "Pressure to stay on the line and not tell anyone",
+      "Message from a normal mobile number, not an official channel"
+    ],
+    "what_to_do": [
+      "Do not pay. Police, courts and tax offices do not take payments through personal wallets.",
+      "Hang up and contact the office yourself using its official number, or visit the nearest police station.",
+      "If someone threatens to leak photos or videos, do not pay. Keep evidence and report it to the Nepal Police Cyber Bureau."
+    ],
+    "example": "Cyber Bureau: tapai ko video viral hudai cha, hataune bhaye paisa pathaunus",
+    "source": "Nepal Police Cyber Bureau; Nepal Telecommunications Authority"
+  },
+  {
+    "id": "task-scam",
+    "type": "job_abroad",
+    "title": "Telegram and WhatsApp 'task' jobs",
+    "how_it_works": "You are paid a small amount for easy tasks like liking videos or rating hotels. Then the tasks need a 'recharge' or deposit to unlock bigger earnings. Your balance grows on screen but can never be withdrawn without paying more.",
+    "warning_signs": [
+      "Pay for liking, rating or reviewing",
+      "You must deposit money to get tasks",
+      "A balance you can see but cannot withdraw",
+      "Group chat full of people showing profits"
+    ],
+    "what_to_do": [
+      "Stop paying. Money you deposit is lost, and paying more never unlocks it.",
+      "Leave the group and block the contacts.",
+      "Report the accounts and payment numbers to Nepal Police Cyber Bureau."
+    ],
+    "example": "Telegram task job: rate hotels and earn daily, first recharge to unlock tasks",
+    "source": "Nepal Police Cyber Bureau public awareness posts"
+  },
+  {
+    "id": "parcel-customs",
+    "type": "romance_investment",
+    "title": "Parcel held at customs, pay to release it",
+    "how_it_works": "A message says a parcel from abroad, often a gift from an online friend, is held at the airport and needs a clearance fee. When you pay, more charges follow: tax, insurance, anti-money-laundering fee.",
+    "warning_signs": [
+      "You did not order anything",
+      "Fees paid to a personal account or wallet",
+      "Each payment leads to a new fee",
+      "Threat that the parcel will be returned or you will be fined"
+    ],
+    "what_to_do": [
+      "Do not pay. Ask the courier company directly using its official number.",
+      "Do not share your citizenship or passport copy."
+    ],
+    "example": "Customs office: your parcel from abroad held, pay clearance today",
+    "source": "Nepal Police Cyber Bureau public awareness posts"
+  }
+]
