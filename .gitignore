@@ -17,8 +17,9 @@ backend/models/*
 *.db-wal
 *.db-shm
 backend/data/community.csv
-.env*
+.env*.local
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+.vercel
