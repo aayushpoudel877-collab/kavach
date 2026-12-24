@@ -7,6 +7,7 @@ export default function Check() {
   const { lang, t } = useT()
   const [text, setText] = useState('')
   const [shot, setShot] = useState(null) // { file, url }
+  const [canRead, setCanRead] = useState(false) // can this server read screenshots?
   const [examples, setExamples] = useState([])
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
@@ -16,6 +17,7 @@ export default function Check() {
   const resultRef = useRef(null)
 
   useEffect(() => { get('/api/examples').then(setExamples).catch(() => {}) }, [])
+  useEffect(() => { get('/api/health').then((h) => setCanRead(h.screenshots)).catch(() => {}) }, [])
 
   // Android share target and links: /?text=... fills the box and checks at once
   useEffect(() => {
@@ -31,7 +33,7 @@ export default function Check() {
   useEffect(() => () => shot && URL.revokeObjectURL(shot.url), [shot])
 
   async function run(msg = text, image = shot) {
-    if (!msg.trim() && !image) return setError(t.errorEmpty)
+    if (!msg.trim() && !image) return setError(canRead ? t.errorEmpty : t.errorEmptyText)
     setBusy(true)
     setError('')
     setResult(null)
@@ -47,13 +49,13 @@ export default function Check() {
   }
 
   function attach(file) {
-    if (!file || !file.type.startsWith('image/')) return
+    if (!canRead || !file || !file.type.startsWith('image/')) return
     setShot({ file, url: URL.createObjectURL(file) })
     setError('')
   }
 
   function onPaste(e) {
-    const img = [...e.clipboardData.items].find((i) => i.type.startsWith('image/'))
+    const img = canRead && [...e.clipboardData.items].find((i) => i.type.startsWith('image/'))
     if (img) {
       e.preventDefault()
       attach(img.getAsFile())
@@ -67,12 +69,12 @@ export default function Check() {
         <form
           onSubmit={(e) => { e.preventDefault(); run() }}
           className={`bubble${dragging ? ' dragging' : ''}`}
-          onDragOver={(e) => { e.preventDefault(); setDragging(true) }}
+          onDragOver={(e) => { e.preventDefault(); setDragging(canRead) }}
           onDragLeave={() => setDragging(false)}
           onDrop={(e) => { e.preventDefault(); setDragging(false); attach(e.dataTransfer.files[0]) }}
         >
           <label htmlFor="msg" className="label">{t.inputLabel}</label>
-          <p id="msg-hint" className="hint">{t.inputHint}</p>
+          <p id="msg-hint" className="hint">{canRead ? t.inputHint : t.inputHintText}</p>
           {shot ? (
             <div className="shot">
               <img src={shot.url} alt="" />
@@ -89,7 +91,7 @@ export default function Check() {
             <button type="submit" className="primary" disabled={busy}>
               {busy ? (shot ? t.reading : t.checking) : t.check}
             </button>
-            {!shot && (
+            {canRead && !shot && (
               <>
                 <button type="button" className="secondary" onClick={() => fileInput.current.click()}>
                   <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 5h3l2-2h6l2 2h3a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm8 3.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9Z" fill="currentColor" /></svg>

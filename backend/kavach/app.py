@@ -116,6 +116,8 @@ def api_check(body: CheckIn):
 
 @app.post("/api/check-image")
 def api_check_image(image: UploadFile = File(...), lang: Lang = "en"):
+    if not ocr.available():
+        raise HTTPException(503, "This server can't read screenshots. Type or paste the message instead.")
     if image.content_type not in {"image/png", "image/jpeg", "image/webp"}:
         raise HTTPException(415, "Upload a PNG, JPEG or WebP screenshot")
     data = image.file.read(ocr.MAX_BYTES + 1)
@@ -185,7 +187,7 @@ def api_stats():
 
 @app.get("/api/health")
 def health():
-    return {"ok": "k" in STATE, "llm": rag.LLM_MODEL if rag.LLM_BASE_URL else None}
+    return {"ok": "k" in STATE, "llm": rag.LLM_MODEL if rag.LLM_BASE_URL else None, "screenshots": ocr.available()}
 
 
 EXAMPLES = [

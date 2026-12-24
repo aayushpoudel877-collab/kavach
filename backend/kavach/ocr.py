@@ -4,6 +4,7 @@ The Devanagari recogniser reads Nepali and Latin letters but drops '.' and '-', 
 ("esewa kyc update com"). So boxes containing Latin text get a second pass with the English
 recogniser, and any link it finds is spliced back into the Nepali reading.
 """
+import importlib.util
 import io
 import re
 import threading
@@ -24,6 +25,10 @@ DOT_REPAIR = re.compile(r"\b([a-z0-9]+(?:-[a-z0-9]+)+|[a-z0-9]+\.[a-z0-9]+)\s+(c
                         re.IGNORECASE)
 # ...or drops it: "esewa-kyc-updatecom". Only hyphenated words, so plain English words ending in "com" are left alone.
 GLUED_TLD = re.compile(r"\b((?:[a-z0-9]+-)+[a-z0-9]+?)(com|xyz|info|online|site|top|click|live|net|org)\b", re.IGNORECASE)
+
+
+def available() -> bool:
+    return importlib.util.find_spec("easyocr") is not None  # the small hosted build leaves it out
 
 
 def reader(lang: str):

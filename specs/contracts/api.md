@@ -45,4 +45,5 @@ The explanation in `Check` is always the template; the page streams the LLM vers
 
 ## `GET /api/stats` → `{ "by_type": {...}, "last_30_days": [{"day": "...", "count": 3}], "top": [{"kind": "url", "value": "esewa-kyc…", "reports": 9}], "model": {metrics} }`
 
-## `GET /api/health`, `GET /api/examples`
+## `GET /api/health` → `{ "ok": true, "llm": "..." | null, "screenshots": true }`, `GET /api/examples`
+The page offers screenshots only when `screenshots` is true. Without OCR on the server, `POST /api/check-image` answers 503.
