@@ -48,6 +48,15 @@ def test_streams_fall_back_to_template(client):
 
 
 @needs_models
+def test_screenshots_offered_only_where_they_can_be_read(client, monkeypatch):
+    assert client.get("/api/health").json()["screenshots"] is True
+    monkeypatch.setattr("kavach.ocr.available", lambda: False)
+    assert client.get("/api/health").json()["screenshots"] is False
+    r = client.post("/api/check-image", files={"image": ("s.png", b"x", "image/png")})
+    assert r.status_code == 503 and "paste the message" in r.json()["detail"]
+
+
+@needs_models
 def test_image_endpoint_rejects_bad_files(client):
     assert client.post("/api/check-image", files={"image": ("a.txt", b"hello", "text/plain")}).status_code == 415
     assert client.post("/api/check-image", files={"image": ("a.png", b"not an image", "image/png")}).status_code == 422
